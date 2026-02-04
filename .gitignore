@@ -41,6 +41,10 @@ wheels/
 .coverage
 htmlcov/
 
+# MCP Registry (secrets)
+.mcpregistry_github_token
+.mcpregistry_registry_token
+
 # Misc
 .DS_Store
 *.log

@@ -933,6 +933,11 @@ async def search_idle_leads(
 # Entry Point
 # ---------------------------------------------------------------------------
 
-if __name__ == "__main__":
+def run() -> None:
+    """Entry point for console script (e.g. kylas-crm-mcp)."""
     logger.info("Starting Kylas CRM MCP Server (Lead only)...")
     mcp.run()
+
+
+if __name__ == "__main__":
+    run()
